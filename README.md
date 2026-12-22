@@ -18,6 +18,7 @@
 | [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/CodeWithPrince989/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -84,6 +85,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
