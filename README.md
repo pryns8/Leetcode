@@ -68,6 +68,7 @@
 | [0205-isomorphic-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/CodeWithPrince989/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -131,6 +132,7 @@
 | [0093-restore-ip-addresses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0205-isomorphic-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/CodeWithPrince989/Leetcode/tree/master/0242-valid-anagram) |
+| [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -223,5 +225,6 @@
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
