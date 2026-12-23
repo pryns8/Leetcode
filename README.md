@@ -121,6 +121,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/CodeWithPrince989/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
@@ -164,6 +165,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/CodeWithPrince989/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 ## Prefix Sum
 |  |
 | ------- |
