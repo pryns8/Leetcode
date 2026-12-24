@@ -22,6 +22,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -93,6 +94,7 @@
 | [0009-palindrome-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/CodeWithPrince989/Leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/3870-count-commas-in-range) |
@@ -261,4 +263,8 @@
 | ------- |
 | [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Geometry
+|  |
+| ------- |
+| [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 <!---LeetCode Topics End-->
