@@ -132,6 +132,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/CodeWithPrince989/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -155,6 +156,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/CodeWithPrince989/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Manacher
 |  |
 | ------- |
