@@ -146,6 +146,7 @@
 | [0006-zigzag-conversion](https://github.com/CodeWithPrince989/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0020-valid-parentheses) |
+| [0038-count-and-say](https://github.com/CodeWithPrince989/Leetcode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/CodeWithPrince989/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0093-restore-ip-addresses) |
