@@ -32,6 +32,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3151-special-array-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3151-special-array-i) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -54,6 +55,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Matrix
 |  |
 | ------- |
@@ -98,6 +100,7 @@
 | [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Bit Manipulation
 |  |
@@ -118,6 +121,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Two Pointers
 |  |
@@ -185,6 +189,7 @@
 | ------- |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3903-smallest-stable-index-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Sliding Window
