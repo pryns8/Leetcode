@@ -30,6 +30,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CodeWithPrince989/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/CodeWithPrince989/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -100,6 +101,7 @@
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
+| [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/3871-count-commas-in-range-ii) |
@@ -280,4 +282,12 @@
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
+## Prime Factorization
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
