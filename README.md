@@ -91,6 +91,7 @@
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 ## Math
 |  |
@@ -172,6 +173,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/CodeWithPrince989/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
