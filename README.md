@@ -43,6 +43,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/CodeWithPrince989/Leetcode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3903-smallest-stable-index-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
@@ -93,6 +94,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Math
 |  |
 | ------- |
@@ -274,6 +276,7 @@
 | ------- |
 | [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Geometry
 |  |
 | ------- |
