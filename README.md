@@ -177,6 +177,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [3707-equal-score-substrings](https://github.com/CodeWithPrince989/Leetcode/tree/master/3707-equal-score-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/CodeWithPrince989/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Manacher
 |  |
@@ -208,6 +209,7 @@
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
+| [3707-equal-score-substrings](https://github.com/CodeWithPrince989/Leetcode/tree/master/3707-equal-score-substrings) |
 | [3903-smallest-stable-index-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Sliding Window
