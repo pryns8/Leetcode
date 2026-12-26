@@ -171,6 +171,7 @@
 | [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0830-positions-of-large-groups](https://github.com/CodeWithPrince989/Leetcode/tree/master/0830-positions-of-large-groups) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
