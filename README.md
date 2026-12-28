@@ -39,6 +39,7 @@
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3151-special-array-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3151-special-array-i) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
@@ -95,6 +96,7 @@
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Math
