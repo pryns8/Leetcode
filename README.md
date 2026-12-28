@@ -25,6 +25,7 @@
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
+| [0565-array-nesting](https://github.com/CodeWithPrince989/Leetcode/tree/master/0565-array-nesting) |
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -229,6 +230,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
+| [0565-array-nesting](https://github.com/CodeWithPrince989/Leetcode/tree/master/0565-array-nesting) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/CodeWithPrince989/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
