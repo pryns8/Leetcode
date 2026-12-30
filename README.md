@@ -38,6 +38,7 @@
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -118,6 +119,7 @@
 | [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/3870-count-commas-in-range) |
