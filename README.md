@@ -29,6 +29,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0896-monotonic-array) |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CodeWithPrince989/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/CodeWithPrince989/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
@@ -70,6 +71,7 @@
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
@@ -116,6 +118,7 @@
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
 | [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -151,6 +154,7 @@
 | [0242-valid-anagram](https://github.com/CodeWithPrince989/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/CodeWithPrince989/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -324,4 +328,12 @@
 |  |
 | ------- |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
