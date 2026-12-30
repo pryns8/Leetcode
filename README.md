@@ -77,6 +77,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/0054-spiral-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/CodeWithPrince989/Leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
@@ -167,6 +169,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/CodeWithPrince989/Leetcode/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/CodeWithPrince989/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0093-restore-ip-addresses) |
