@@ -107,6 +107,7 @@
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
+| [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
@@ -210,6 +211,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/CodeWithPrince989/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -243,6 +245,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0020-valid-parentheses) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
