@@ -28,6 +28,7 @@
 | [0565-array-nesting](https://github.com/CodeWithPrince989/Leetcode/tree/master/0565-array-nesting) |
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
+| [0860-lemonade-change](https://github.com/CodeWithPrince989/Leetcode/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0896-monotonic-array) |
 | [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -71,6 +72,7 @@
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
+| [0860-lemonade-change](https://github.com/CodeWithPrince989/Leetcode/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
