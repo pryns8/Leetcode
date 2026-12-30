@@ -31,6 +31,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CodeWithPrince989/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/CodeWithPrince989/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -111,6 +112,7 @@
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
 | [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -294,6 +296,7 @@
 |  |
 | ------- |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Euler's Totient Function
 |  |
 | ------- |
