@@ -115,6 +115,7 @@
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/CodeWithPrince989/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1390-four-divisors](https://github.com/CodeWithPrince989/Leetcode/tree/master/1390-four-divisors) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/3870-count-commas-in-range) |
