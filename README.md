@@ -28,6 +28,7 @@
 | [0565-array-nesting](https://github.com/CodeWithPrince989/Leetcode/tree/master/0565-array-nesting) |
 | [0643-maximum-average-subarray-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
+| [0896-monotonic-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CodeWithPrince989/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/CodeWithPrince989/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
