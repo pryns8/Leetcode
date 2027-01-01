@@ -22,6 +22,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0303-range-sum-query-immutable](https://github.com/CodeWithPrince989/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0313-super-ugly-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -240,6 +241,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/CodeWithPrince989/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/0724-find-pivot-index) |
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -341,4 +343,8 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/CodeWithPrince989/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/CodeWithPrince989/Leetcode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
