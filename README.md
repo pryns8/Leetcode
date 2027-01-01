@@ -46,6 +46,7 @@
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2248-intersection-of-multiple-arrays](https://github.com/CodeWithPrince989/Leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/CodeWithPrince989/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
@@ -113,6 +114,7 @@
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2248-intersection-of-multiple-arrays](https://github.com/CodeWithPrince989/Leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -172,6 +174,7 @@
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/CodeWithPrince989/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [2248-intersection-of-multiple-arrays](https://github.com/CodeWithPrince989/Leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -326,6 +329,7 @@
 | ------- |
 | [0299-bulls-and-cows](https://github.com/CodeWithPrince989/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0451-sort-characters-by-frequency](https://github.com/CodeWithPrince989/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [2248-intersection-of-multiple-arrays](https://github.com/CodeWithPrince989/Leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/CodeWithPrince989/Leetcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Geometry
 |  |
