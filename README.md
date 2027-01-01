@@ -52,6 +52,7 @@
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3151-special-array-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3151-special-array-i) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3248-snake-in-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -172,6 +173,7 @@
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/CodeWithPrince989/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/CodeWithPrince989/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Two Pointers
 |  |
@@ -188,6 +190,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/CodeWithPrince989/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3983-subsequence-after-one-replacement](https://github.com/CodeWithPrince989/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
