@@ -22,6 +22,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0313-super-ugly-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0454-4sum-ii) |
@@ -63,6 +64,7 @@
 | [0053-maximum-subarray](https://github.com/CodeWithPrince989/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/CodeWithPrince989/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0313-super-ugly-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0313-super-ugly-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -116,6 +118,7 @@
 | [0043-multiply-strings](https://github.com/CodeWithPrince989/Leetcode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/CodeWithPrince989/Leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0313-super-ugly-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/CodeWithPrince989/Leetcode/tree/master/0335-self-crossing) |
 | [0372-super-pow](https://github.com/CodeWithPrince989/Leetcode/tree/master/0372-super-pow) |
 | [0445-add-two-numbers-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0445-add-two-numbers-ii) |
