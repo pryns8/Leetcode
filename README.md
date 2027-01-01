@@ -52,6 +52,7 @@
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3151-special-array-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3151-special-array-i) |
+| [3248-snake-in-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -94,6 +95,7 @@
 | [0054-spiral-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/0054-spiral-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3248-snake-in-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/3248-snake-in-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -217,6 +219,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [3248-snake-in-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3707-equal-score-substrings](https://github.com/CodeWithPrince989/Leetcode/tree/master/3707-equal-score-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/CodeWithPrince989/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Manacher
