@@ -140,6 +140,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/CodeWithPrince989/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/CodeWithPrince989/Leetcode/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CodeWithPrince989/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -353,4 +354,8 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/CodeWithPrince989/Leetcode/tree/master/0303-range-sum-query-immutable) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeWithPrince989/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
