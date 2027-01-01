@@ -51,6 +51,7 @@
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/CodeWithPrince989/Leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/CodeWithPrince989/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWithPrince989/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/CodeWithPrince989/Leetcode/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/CodeWithPrince989/Leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3151-special-array-i](https://github.com/CodeWithPrince989/Leetcode/tree/master/3151-special-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/CodeWithPrince989/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
@@ -71,6 +72,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0313-super-ugly-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0313-super-ugly-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithPrince989/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/CodeWithPrince989/Leetcode/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [3351-sum-of-good-subsequences](https://github.com/CodeWithPrince989/Leetcode/tree/master/3351-sum-of-good-subsequences) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/CodeWithPrince989/Leetcode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
